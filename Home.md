@@ -4,7 +4,7 @@
 ### Creep Production
 1. role type
   - Haul
-  - [Mine](mine)
+  - [Mine](mining)
   - Upgrade
   - Supply
   - Engineer
