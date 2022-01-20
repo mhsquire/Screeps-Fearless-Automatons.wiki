@@ -1,7 +1,7 @@
 # Fearless Automaton Main Page
 
 ## Epics
-### Creep Production Roles
+### 1. Creep Production Roles
   1. Haul
   2. [Mine](mining)
   3. Upgrade
@@ -11,13 +11,13 @@
   7. Heal
   8. Guard
 
-### Earthworks Roles
+### 2. Earthworks Roles
 1. Defense Engineer
   - Ramparts
   - walls
 2. Tower
 
-### Colonization
+### 3. Colonization
 1. Claim
 2. Engineer
 3. Scout
